@@ -251,7 +251,8 @@
     "slug": "nlc",
     "name": "NLC",
     "region": "EMEA",
-    "image": "https://static.lolesports.com/leagues/1778584186679_nlc_monogram_gold.png"
+    "image": "https://static.lolesports.com/leagues/1778584186679_nlc_monogram_gold.png",
+    "hidden": true
   },
   {
     "slug": "pcs",
@@ -276,6 +277,12 @@
     "name": "Road of Legends",
     "region": "EMEA",
     "image": "https://static.lolesports.com/leagues/1737450944766_ROL_DARKBG.png"
+  },
+  {
+    "slug": "solstice_league",
+    "name": "Solstice League",
+    "region": "EMEA",
+    "image": "https://static.lolesports.com/leagues/1796322068526_SolsticeLeagueLogoWhite1.png"
   },
   {
     "slug": "turkiye-sampiyonluk-ligi",
