@@ -160,6 +160,12 @@
     "image": "https://static.lolesports.com/leagues/1790925122018_LCS_2024.png"
   },
   {
+    "slug": "liga_zabki",
+    "name": "League of Żabka",
+    "region": "EMEA",
+    "image": "https://static.lolesports.com/leagues/1798036275623_LoL_Logos.png"
+  },
+  {
     "slug": "lec",
     "name": "LEC",
     "region": "EMEA",
@@ -265,12 +271,6 @@
     "name": "Prime League",
     "region": "EMEA",
     "image": "https://static.lolesports.com/leagues/PrimeLeagueResized.png"
-  },
-  {
-    "slug": "rift_legends",
-    "name": "Rift Legends",
-    "region": "EMEA",
-    "image": "https://static.lolesports.com/leagues/1736963779891_Logo_short_lightRL__.png"
   },
   {
     "slug": "roadoflegends",
